@@ -1,4 +1,9 @@
 [[manager.prepend_keymap]]
+on = ["g", "l"]
+run = "shell --block 'git log --graph --format=\"%C(bold blue)%h%C(reset) %C(bold green)(%ar)%C(reset) %s %C(dim cyan)[%an]%C(reset)\" --all | less -R'"
+desc = "Git log"
+
+[[manager.prepend_keymap]]
 on = ["g", "c"]
 run = "cd ~/.config"
 desc = "Go to config directory"
