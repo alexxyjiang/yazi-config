@@ -4,7 +4,7 @@ local git_colors = { clean = "green", leading = "cyan", other = "yellow" }
 -- Show git branch in header right side when inside a git repo
 Header:children_add(function()
   local cwd = tostring(cx.active.current.cwd)
-  local handle = io.popen("git -C " .. string.format("%q", cwd) .. " status --porcelain=v2 --branch 2>/dev/null")
+  local handle = io.popen("git --no-optional-locks -C " .. string.format("%q", cwd) .. " status --porcelain=v2 --branch 2>/dev/null")
   if not handle then return ui.Line({}) end
   local status = handle:read("*a")
   local ok = handle:close()
