@@ -1,5 +1,9 @@
 # Theme: Tokyo Night inspired theme - aligned with current zsh ls colors
 
+# Blue directory text; inherit the default background.
+[mgr]
+cwd = { fg = "blue" }
+
 [mode]
 normal_alt = { fg = "blue", bg = "reset", bold = true }
 normal_main = { fg = "black", bg = "blue", bold = true }
